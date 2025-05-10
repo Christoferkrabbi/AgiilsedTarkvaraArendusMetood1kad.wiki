@@ -31,10 +31,3 @@ Disadvantages: integration of new increments can be challenging, especially if t
 Comparison: iterational model focuses on repeating cycles of development, frequent feedback from user in each iteration, leading to changes, good for projects where full scope isn't sure yet, high flexibility in risk management: risks are addressed in each iteration, allowing frequent adjustments Progressive refinement: The system is progressively refined with each iteration, but not complete until the final iteration.
 
 Incremental Model: has growing approach: the system is built in parts, with each increment adding new funcionalities. frequent feedback, feedback is given
-
----
-
-
----
-
-
