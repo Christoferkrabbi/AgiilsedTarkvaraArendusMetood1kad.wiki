@@ -13,6 +13,8 @@ Problems relating to the system architecture can arise because all the requireme
 Although the cost of change is lower, it is not well suited to frequently shifting requirements.
 [www.scaler.com](https://www.scaler.com/topics/software-engineering/iterative-model-in-software-engineering/)
 
+---
+
 Incremental model is software development model where the the project is divided into smaller pieces, self working modules. the main Phases are:
 
 requirements gathering.
@@ -29,3 +31,26 @@ Disadvantages: integration of new increments can be challenging, especially if t
 Comparison: iterational model focuses on repeating cycles of development, frequent feedback from user in each iteration, leading to changes, good for projects where full scope isn't sure yet, high flexibility in risk management: risks are addressed in each iteration, allowing frequent adjustments Progressive refinement: The system is progressively refined with each iteration, but not complete until the final iteration.
 
 Incremental Model: has growing approach: the system is built in parts, with each increment adding new funcionalities. frequent feedback, feedback is given
+
+---
+
+The Waterfall model is a software development approach where the project is divided into phases. Each phase must be completed before the next one begins, with no going back. Like a waterfall going down where there is no going back up
+
+The main things about Waterfall method:
+Sequential phases – Each phase (requirements analysis, design, development, testing, deployment, maintenance) occurs in a specific order.
+Clear, documented requirements – All functional and non-functional requirements are defined before development begins.
+Plan-based work – The project is based on a clear, fixed plan.
+Limited flexibility – Making changes after a phase is completed is difficult and costly.
+Final product is visible late – The software is only fully realized at the end of the development and testing phases.
+
+Example:
+The Waterfall model is often used in government software projects or financial sector systems, where requirements are clear from the start and the project must comply with strict regulations.
+
+Advantages:
+Easy to understand and manage – The phases are well-defined and easy to follow.
+Suitable for small projects – Where the requirements are known upfront and unlikely to change.
+Strong documentation – Each phase is well-documented, which makes maintenance and transitions smoother.
+
+Disadvantages:
+Hard to make changes – If an issue comes up during development, it can be costly to go back to earlier phases.
+Late client feedback – Since the working software is only shown at the end, it may not meet expectations. 
