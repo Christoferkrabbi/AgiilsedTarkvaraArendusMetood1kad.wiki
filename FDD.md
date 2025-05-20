@@ -1,4 +1,4 @@
-Created a burn up chart of a library. Wrote down build overall model, build feature model and plan by feature models of spotify and wrote a short code in python to to find songs from all songs list(massive). In this project, I applied FDD principles by modeling Spotify’s system (overall model), listing its core features, and creating a feature-based plan.
+Created a burn up chart of a library. Wrote down build overall model, build feature model and plan by feature models of spotify and wrote a short code in python to to find songs from all songs list(massiiv). In this project, I applied FDD principles by modeling Spotify’s system (overall model), listing its core features, and creating a feature-based plan.
 
 ---
 
